@@ -1,0 +1,32 @@
+--- git status ---
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+  (commit or discard the untracked or modified content in submodules)
+	modified:   IsaacLab (modified content, untracked content)
+	modified:   booster_assets (untracked content)
+	modified:   booster_deploy (modified content)
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	source/booster_train/booster_train/tasks/manager_based/beyond_mimic/robots/k1/gesture_001/
+
+no changes added to commit (use "git add" and/or "git commit -a") 
+
+
+--- git diff ---
+diff --git a/IsaacLab b/IsaacLab
+--- a/IsaacLab
++++ b/IsaacLab
+@@ -1 +1 @@
+-Subproject commit 549768529e3859845794a05b8fd3dfd00edadc9e
++Subproject commit 549768529e3859845794a05b8fd3dfd00edadc9e-dirty
+diff --git a/booster_deploy b/booster_deploy
+--- a/booster_deploy
++++ b/booster_deploy
+@@ -1 +1 @@
+-Subproject commit 563e7c37e7468b3b96ad9f84f9e61becea3b7fb8
++Subproject commit 563e7c37e7468b3b96ad9f84f9e61becea3b7fb8-dirty
